@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>My Anime World</title>
     <meta name="title" content="My Anime World - Revolves Around Gintama">
     <meta name="description" content="Explore a personal anime world that revolves around Gintama. Discover anime rankings, recommendations, and blog content from a dedicated Gintama fan.">
@@ -14,19 +13,19 @@
     <meta name="revisit-after" content="7 days">
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://myanimeworld.org/website.html">
+    <meta property="og:url" content="https://myanimeworld.org/">
     <meta property="og:title" content="My Anime World - Revolves Around Gintama">
     <meta property="og:description" content="A personal anime website featuring rankings, recommendations, and blog content from a dedicated Gintama fan.">
     <meta property="og:image" content="https://myanimeworld.org/Gheader.png">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://myanimeworld.org/website.html">
+    <meta property="twitter:url" content="https://myanimeworld.org/">
     <meta property="twitter:title" content="My Anime World - Revolving Around Gintama">
     <meta property="twitter:description" content="A personal anime website featuring rankings, recommendations, and blog content from a dedicated Gintama fan.">
     <meta property="twitter:image" content="https://myanimeworld.org/Gheader.png">
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://myanimeworld.org/website.html">
+    <link rel="canonical" href="https://myanimeworld.org/">
     <!-- Favicon -->
     <link rel="icon" href="favgincon.png" type="image/png">
     <link rel="shortcut icon" href="favgincon.png" type="image/png">
@@ -139,6 +138,8 @@
             text-shadow: 2px 2px 4px black;
         }
         
+        h1.title-main { margin: 0; font-weight: normal; }
+
         .title-main {
             padding-left: 160px;
             font-size: 50pt; 
@@ -421,16 +422,17 @@
         <div class="header">
             <img class="header-image" src="Gheader.png" alt="Gintama header image">
             <div class="title-container">
-                <div class="title-main">My anime world</div>
+                <h1 class="title-main">My anime world</h1>
                 <div class="title-sub">~ revolves around Gintama ~</div>
             </div>
         </div>
     </a>
-    
+
+    <main>
     <!-- Buttons leading to new tab pages and static butterflies -->
     <div class="button-container">
         <div style="position: relative;">
-            <a href="animelist table.html" target="_blank" class="nav-button" style="text-decoration: none;" onclick="fetch('/api/track', {method:'POST', keepalive:true, body: JSON.stringify({type:'click', button:'anime_list'})})">Anime list</a>
+            <a href="animelist.html" target="_blank" class="nav-button" style="text-decoration: none;" onclick="fetch('/api/track', {method:'POST', keepalive:true, body: JSON.stringify({type:'click', button:'anime_list'})})">Anime list</a>
             <div class="butterfly-bg medium static-butterfly" style="position: absolute; top: 35px; right: -45px; transform: translateY(-50%);">
                 <img src="butterflyright.png" alt="Background butterfly" />
             </div>
@@ -536,16 +538,16 @@
     
     <div class="content">
         <p>
-            This site exists for the reason to create a very random blog and a <a href="animelist table.html" target="_blank" style="color: white; text-decoration: underline;">list</a> of ~ 150 anime that I have watched. The site mainly features <span class="bold-gintama">Gintama</span> and every other anime is assessed in the light of or comparison to <span class="bold-gintama">Gintama</span>, my favourite anime of all time. This site, the attached blog and <a href="animelist.html" style="color: white; text-decoration: underline;">list</a> are a pedestal raised for <span class="bold-gintama">Gintama</span>.
-            Other anime are also discussed and recommended here. The <a href="animelist table.html" target="_blank" style="color: white; text-decoration: underline;">list</a> categorises, scores and sorts anime based on my personal preferences and priorities so it might be very dividing and controversial for many. Everything is compared to my personal N.o. 1: <span class="bold-gintama">GINTAMA</span>.
+            This site exists for the reason to create a very random blog and a <a href="animelist.html" target="_blank" style="color: white; text-decoration: underline;">list</a> of ~ 150 anime that I have watched. The site mainly features <span class="bold-gintama">Gintama</span> and every other anime is assessed in the light of or comparison to <span class="bold-gintama">Gintama</span>, my favourite anime of all time. This site, the attached blog and <a href="animelist.html" style="color: white; text-decoration: underline;">list</a> are a pedestal raised for <span class="bold-gintama">Gintama</span>.
+            Other anime are also discussed and recommended here. The <a href="animelist.html" target="_blank" style="color: white; text-decoration: underline;">list</a> categorises, scores and sorts anime based on my personal preferences and priorities so it might be very dividing and controversial for many. Everything is compared to my personal N.o. 1: <span class="bold-gintama">GINTAMA</span>.
         </p>
         
         <hr>
         
         <p>
-            <span class="warning">Warning:</span> Anime is a form of art and one of my favourite forms at that. Every anime is an artwork and as such they will resonate differently with everyone. Tastes differ and are subjective. My opinion does not reflect the mainstream nor does it want to blend in the mass of popular anime. My standards for anime are based on the quality of drawings, sceneries, animation, the depth and / or goal of the story, the depth of the characters and that the anime (and obviously the story) is finished / completed not hanging in the air. Fun fact: <span class="bold-gintama">Gintama</span> only barely just made it :D. An unfinished anime, even if it is one of the bests, will never score on my <a href="animelist table.html" target="_blank" style="color: white; text-decoration: underline;">list</a> nor will anything that is clearly out only for the money. These might explain why the Big Three are not here.
+            <span class="warning">Warning:</span> Anime is a form of art and one of my favourite forms at that. Every anime is an artwork and as such they will resonate differently with everyone. Tastes differ and are subjective. My opinion does not reflect the mainstream nor does it want to blend in the mass of popular anime. My standards for anime are based on the quality of drawings, sceneries, animation, the depth and / or goal of the story, the depth of the characters and that the anime (and obviously the story) is finished / completed not hanging in the air. Fun fact: <span class="bold-gintama">Gintama</span> only barely just made it :D. An unfinished anime, even if it is one of the bests, will never score on my <a href="animelist.html" target="_blank" style="color: white; text-decoration: underline;">list</a> nor will anything that is clearly out only for the money. These might explain why the Big Three are not here.
             I do not read manga, that is a different type of art to which I cannot connect not even for my favourite anime. Regardless,<span class="green-text"> SORACHI HIDEAKI</span> is my personal hero and I appreciate all the hard work, years and effort he put into making <span class="bold-gintama">Gintama</span>.
-            When browsing my <a href="animelist table.html" target="_blank" style="color: white; text-decoration: underline;">list</a> which ranks very differently from the most popular ones, please beware that it is based on my and only my opinion. My <a href="animelist table.html" target="_blank" style="color: white; text-decoration: underline;">list</a> and my anime world that revolves around <span class="bold-gintama">Gintama</span> might catch the eyes of those who search for the same in this world as I do: humour, sarcasm, deep characters and a twist that either rips your heart apart or sets it back to peace. Well, <span class="bold-gintama">Gintama</span> does both and more for me.
+            When browsing my <a href="animelist.html" target="_blank" style="color: white; text-decoration: underline;">list</a> which ranks very differently from the most popular ones, please beware that it is based on my and only my opinion. My <a href="animelist.html" target="_blank" style="color: white; text-decoration: underline;">list</a> and my anime world that revolves around <span class="bold-gintama">Gintama</span> might catch the eyes of those who search for the same in this world as I do: humour, sarcasm, deep characters and a twist that either rips your heart apart or sets it back to peace. Well, <span class="bold-gintama">Gintama</span> does both and more for me.
         </p>
         
         <div style="color: white; font-family: sans-serif;">
@@ -591,7 +593,7 @@
             The voice actor who reaches the depth of my heart stirring it with his deep tone and silky hoarseness: <span class="green-text">TAKEHITO KOYASU</span>. He became my favourite voice to listen to in the world.
         </p>
     </div>
-    
+    </main>
     
     <footer>
         <!-- Logo container with reliable online sources -->
